@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { FaGithub } from "react-icons/fa";
-import { ExternalLink, Sparkles } from "lucide-react";
+import {  Sparkles } from "lucide-react";
 
 const project = {
   title: "MarkPilot AI",
@@ -68,15 +68,7 @@ function Projects() {
                 GitHub
               </a>
 
-              <a
-                href={project.demo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 px-5 py-3 rounded-xl border border-line hover:border-accent-soft hover:text-accent-soft transition-colors"
-              >
-                <ExternalLink size={16} />
-                Live Demo
-              </a>
+              
             </div>
           </div>
         </motion.div>
